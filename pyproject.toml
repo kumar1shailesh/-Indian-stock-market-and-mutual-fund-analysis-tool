@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indian-market-analyzer"
+version = "0.1.0"
+description = "Configurable Indian stock + mutual fund analyzer — open-source data sources, plug-and-play"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shailesh Yadav" }]
+keywords = ["nse", "bse", "amfi", "mutual-funds", "stocks", "india", "analysis", "yfinance"]
+
+[project.scripts]
+market = "market_ai.cli:app"
+market-serve = "market_ai.api.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

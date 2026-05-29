@@ -1,0 +1,15 @@
+name: BANK NIFTY
+description: 12 large Indian banks (illustrative; verify before use)
+tickers:
+  - HDFCBANK.NS
+  - ICICIBANK.NS
+  - SBIN.NS
+  - AXISBANK.NS
+  - KOTAKBANK.NS
+  - INDUSINDBK.NS
+  - BANKBARODA.NS
+  - PNB.NS
+  - FEDERALBNK.NS
+  - IDFCFIRSTB.NS
+  - AUBANK.NS
+  - BANDHANBNK.NS

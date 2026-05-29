@@ -1,0 +1,13 @@
+scheme_code,scheme_name,fund_house,category,plan,option,nav,nav_date,returns_json
+S-LC-1,Sample Large Cap Growth Direct,Sample AMC,Large Cap Fund,direct,growth,142.35,2026-05-29,"{""30"":2.1,""90"":5.4,""365"":18.7}"
+S-LC-2,Sample Bluechip Growth Direct,Bluechip AMC,Large Cap Fund,direct,growth,128.10,2026-05-29,"{""30"":1.8,""90"":4.9,""365"":16.2}"
+S-MC-1,Sample Mid Cap Growth Direct,Sample AMC,Mid Cap Fund,direct,growth,98.50,2026-05-29,"{""30"":3.5,""90"":8.1,""365"":31.4}"
+S-MC-2,Sample Mid Cap Opp Growth Direct,Opportunity AMC,Mid Cap Fund,direct,growth,77.80,2026-05-29,"{""30"":2.9,""90"":7.8,""365"":28.9}"
+S-SC-1,Sample Small Cap Growth Direct,Small AMC,Small Cap Fund,direct,growth,65.20,2026-05-29,"{""30"":4.2,""90"":10.4,""365"":38.2}"
+S-SC-2,Sample Emerging Small Cap Direct,EmergingAMC,Small Cap Fund,direct,growth,58.90,2026-05-29,"{""30"":3.7,""90"":9.6,""365"":35.6}"
+S-FX-1,Sample Flexi Cap Growth Direct,Sample AMC,Flexi Cap Fund,direct,growth,88.20,2026-05-29,"{""30"":2.7,""90"":7.0,""365"":22.1}"
+S-MUL-1,Sample Multi Cap Growth Direct,Sample AMC,Multi Cap Fund,direct,growth,76.40,2026-05-29,"{""30"":2.6,""90"":7.4,""365"":24.8}"
+S-ELSS-1,Sample Tax Saver Growth Direct,Sample AMC,ELSS,direct,growth,84.10,2026-05-29,"{""30"":2.3,""90"":6.4,""365"":21.5}"
+S-IDX-1,Sample Nifty 50 Index Direct,IndexAMC,Index Fund,direct,growth,210.00,2026-05-29,"{""30"":1.5,""90"":4.6,""365"":15.4}"
+S-IDCW-1,Sample Large Cap IDCW Direct,Sample AMC,Large Cap Fund,direct,idcw,32.50,2026-05-29,"{""30"":2.0,""90"":5.0,""365"":17.0}"
+S-REG-1,Sample Large Cap Growth Regular,Sample AMC,Large Cap Fund,regular,growth,138.00,2026-05-29,"{""30"":2.0,""90"":5.1,""365"":17.6}"

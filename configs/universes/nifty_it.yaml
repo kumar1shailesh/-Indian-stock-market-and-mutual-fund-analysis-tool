@@ -1,0 +1,13 @@
+name: NIFTY IT
+description: Indian IT sector index (illustrative)
+tickers:
+  - TCS.NS
+  - INFY.NS
+  - HCLTECH.NS
+  - WIPRO.NS
+  - TECHM.NS
+  - LTIM.NS
+  - PERSISTENT.NS
+  - COFORGE.NS
+  - MPHASIS.NS
+  - LTTS.NS

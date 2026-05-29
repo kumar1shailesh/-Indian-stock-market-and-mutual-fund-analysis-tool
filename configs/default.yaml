@@ -1,0 +1,50 @@
+# Indian Market Analyzer — main configuration.
+# Every key can be overridden via env vars (see market_ai/config.py).
+
+version: 1
+
+# ─────────────────────────────── plugin selection ───────────────────────────
+plugins:
+  stocks: yfinance       # yfinance | csv | mock
+  funds:  amfi           # amfi | mfapi | csv | mock
+  notification: log      # log | webhook
+
+# Force offline mode (uses csv/mock plugins regardless of selection above).
+offline: false
+
+# ─────────────────────────────── stocks universe ────────────────────────────
+stocks:
+  default_universe: nifty50
+  universes_dir: ./configs/universes
+  top_k: 10                 # default top-N for "top stocks" queries
+  lookback_days: 30         # for momentum / SMA calculations
+  metrics:                  # weighted score used by the analyst agent
+    weights:
+      pct_change_1d: 0.20
+      pct_change_5d: 0.20
+      momentum_30d: 0.25    # close / 30d SMA - 1
+      volume_zscore: 0.15
+      proximity_52w_high: 0.20
+
+# ─────────────────────────────── mutual funds ───────────────────────────────
+funds:
+  top_k: 5
+  categories:               # only these MFs are considered
+    - "Large Cap Fund"
+    - "Mid Cap Fund"
+    - "Small Cap Fund"
+    - "Multi Cap Fund"
+    - "Flexi Cap Fund"
+    - "ELSS"
+  growth_only: true         # ignore IDCW/Dividend plans
+  direct_only: true         # prefer direct plans
+  returns_horizons_days: [30, 90, 365]
+  growth_metric_horizon: 365   # rank by 1Y return for "high growth"
+
+# ─────────────────────────────── runtime ────────────────────────────────────
+audit:
+  enabled: true
+  file: ./audit_log.jsonl
+
+reports:
+  output_dir: ./reports
